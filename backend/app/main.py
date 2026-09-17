@@ -112,6 +112,7 @@ def health() -> dict:
 @app.get("/api/meta")
 def meta(db: Session = Depends(get_db)) -> dict:
     store = PostgresStore(db)
+    store  = PostgresStore(db)
     return {
         "data_source": state.last_data_source,
         "last_ingest_note": state.last_ingest_note,
