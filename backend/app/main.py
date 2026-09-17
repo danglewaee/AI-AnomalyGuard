@@ -3,12 +3,12 @@ import json
 from contextlib import suppress
 
 from fastapi import Depends, FastAPI, HTTPException, Query, WebSocket, WebSocketDisconnect
-from fastapi import Depends, FastAPI, HTTPException, Query, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import PlainTextResponse
 from fastapi.security import OAuth2PasswordRequestForm
 from prometheus_client import CONTENT_TYPE_LATEST, generate_latest
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session 
+#  add alchemy to import session
 
 from app.api.routes.alerts import router as alerts_router
 from app.api.routes.community import router as community_router
